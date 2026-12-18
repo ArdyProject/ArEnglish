@@ -1,0 +1,136 @@
+{
+  "packId": "core_day1",
+  "version": 1,
+  "words": [
+    {"id":"n1","english":"morning","indonesian":"pagi","ipa":"/ˈmɔːrnɪŋ/","pos":"NOUN","definitionEn":"The early part of the day from sunrise until noon.","exampleEn":"I study English every morning before work.","exampleId":"Saya belajar bahasa Inggris setiap pagi sebelum bekerja.","synonyms":["dawn","daybreak"],"antonyms":["evening","night"]},
+    {"id":"n2","english":"book","indonesian":"buku","ipa":"/bʊk/","pos":"NOUN","definitionEn":"A written or printed work consisting of pages glued or sewn together.","exampleEn":"She borrowed an English grammar book from the library.","exampleId":"Dia meminjam buku tata bahasa Inggris dari perpustakaan.","synonyms":["volume","tome"],"antonyms":[]},
+    {"id":"n3","english":"friend","indonesian":"teman","ipa":"/frɛnd/","pos":"NOUN","definitionEn":"A person with whom one has a bond of mutual affection.","exampleEn":"My friend helps me practice speaking English.","exampleId":"Teman saya membantu saya berlatih berbicara bahasa Inggris.","synonyms":["companion","ally"],"antonyms":["enemy","stranger"]},
+    {"id":"n4","english":"house","indonesian":"rumah","ipa":"/haʊs/","pos":"NOUN","definitionEn":"A building for human habitation.","exampleEn":"Their house stands near a quiet green park.","exampleId":"Rumah mereka berdiri di dekat taman hijau yang tenang.","synonyms":["home","dwelling"],"antonyms":[]},
+    {"id":"n5","english":"water","indonesian":"air","ipa":"/ˈwɔːtər/","pos":"NOUN","definitionEn":"A colorless, transparent, odorless liquid vital to life.","exampleEn":"Please drink a glass of clean water.","exampleId":"Silakan minum segelas air bersih.","synonyms":["aqua"],"antonyms":[]},
+    {"id":"n6","english":"teacher","indonesian":"guru","ipa":"/ˈtiːtʃər/","pos":"NOUN","definitionEn":"A person who teaches, especially in a school.","exampleEn":"The teacher explained the new vocabulary clearly.","exampleId":"Guru itu menjelaskan kosakata baru dengan jelas.","synonyms":["educator","instructor"],"antonyms":["student"]},
+    {"id":"n7","english":"time","indonesian":"waktu","ipa":"/taɪm/","pos":"NOUN","definitionEn":"The indefinite continued progress of existence and events.","exampleEn":"Consistency over time builds real fluency.","exampleId":"Konsistensi seiring waktu membangun kefasihan nyata.","synonyms":["period","duration"],"antonyms":[]},
+    {"id":"n8","english":"voice","indonesian":"suara","ipa":"/vɔɪs/","pos":"NOUN","definitionEn":"The sound produced in a person's larynx and uttered through the mouth.","exampleEn":"Record your voice to check your pronunciation.","exampleId":"Rekam suara Anda untuk memeriksa pelafalan.","synonyms":["speech","tone"],"antonyms":["silence"]},
+    {"id":"n9","english":"road","indonesian":"jalan","ipa":"/roʊd/","pos":"NOUN","definitionEn":"A wide way leading from one place to another.","exampleEn":"Every step along this road brings you closer to 2027 fluency.","exampleId":"Setiap langkah di jalan ini mendekatkan Anda pada kefasihan 2027.","synonyms":["path","street"],"antonyms":[]},
+    {"id":"n10","english":"idea","indonesian":"ide","ipa":"/aɪˈdiːə/","pos":"NOUN","definitionEn":"A thought or suggestion as to a possible course of action.","exampleEn":"Writing daily notes is a practical idea.","exampleId":"Menulis catatan harian adalah ide yang praktis.","synonyms":["concept","thought"],"antonyms":["fact"]},
+
+    {"id":"v1","english":"learn","indonesian":"belajar","ipa":"/lɜːrn/","pos":"VERB","definitionEn":"Gain or acquire knowledge of or skill in something.","exampleEn":"We learn thirty new words every single day.","exampleId":"Kita belajar tiga puluh kata baru setiap hari.","synonyms":["study","acquire"],"antonyms":["forget","ignore"]},
+    {"id":"v2","english":"speak","indonesian":"berbicara","ipa":"/spiːk/","pos":"VERB","definitionEn":"Say something in order to convey information or express a feeling.","exampleEn":"Speak slowly and pronounce each syllable.","exampleId":"Berbicaralah perlahan dan ucapkan setiap suku kata.","synonyms":["talk","converse"],"antonyms":["listen","keep silent"]},
+    {"id":"v3","english":"read","indonesian":"membaca","ipa":"/riːd/","pos":"VERB","definitionEn":"Look at and comprehend the meaning of written or printed matter.","exampleEn":"Read a short story before going to sleep.","exampleId":"Bacalah sebuah cerita pendek sebelum tidur.","synonyms":["peruse","scan"],"antonyms":["write"]},
+    {"id":"v4","english":"write","indonesian":"menulis","ipa":"/raɪt/","pos":"VERB","definitionEn":"Mark letters, words, or symbols on a surface.","exampleEn":"Write three example sentences in your notebook.","exampleId":"Tulislah tiga kalimat contoh di buku catatan Anda.","synonyms":["compose","record"],"antonyms":["read","erase"]},
+    {"id":"v5","english":"listen","indonesian":"mendengarkan","ipa":"/ˈlɪsən/","pos":"VERB","definitionEn":"Give one's attention to a sound.","exampleEn":"Listen carefully to the native pronunciation.","exampleId":"Dengarkan dengan saksama pelafalan penutur asli.","synonyms":["hear","attend"],"antonyms":["ignore","speak"]},
+    {"id":"v6","english":"remember","indonesian":"mengingat","ipa":"/rɪˈmɛmbər/","pos":"VERB","definitionEn":"Have in or be able to bring to one's mind an awareness of something.","exampleEn":"Spaced repetition helps you remember vocabulary longer.","exampleId":"Pengulangan berjarak membantu Anda mengingat kosakata lebih lama.","synonyms":["recall","retain"],"antonyms":["forget"]},
+    {"id":"v7","english":"walk","indonesian":"berjalan","ipa":"/wɔːk/","pos":"VERB","definitionEn":"Move at a regular pace by lifting and setting down each foot.","exampleEn":"They walk to the library every afternoon.","exampleId":"Mereka berjalan ke perpustakaan setiap sore.","synonyms":["stroll","stride"],"antonyms":["run","stand"]},
+    {"id":"v8","english":"understand","indonesian":"memahami","ipa":"/ˌʌndərˈstænd/","pos":"VERB","definitionEn":"Perceive the intended meaning of words or a speaker.","exampleEn":"I understand the grammar rule now.","exampleId":"Saya memahami aturan tata bahasa itu sekarang.","synonyms":["comprehend","grasp"],"antonyms":["misunderstand"]},
+    {"id":"v9","english":"build","indonesian":"membangun","ipa":"/bɪld/","pos":"VERB","definitionEn":"Construct something by putting parts or material together.","exampleEn":"Daily practice will build your confidence.","exampleId":"Latihan harian akan membangun kepercayaan diri Anda.","synonyms":["construct","create"],"antonyms":["destroy","dismantle"]},
+    {"id":"v10","english":"share","indonesian":"berbagi","ipa":"/ʃɛr/","pos":"VERB","definitionEn":"Have a portion of something with another or others.","exampleEn":"Share what you learned with a study partner.","exampleId":"Bagikan apa yang Anda pelajari dengan teman belajar.","synonyms":["distribute","exchange"],"antonyms":["keep","hoard"]},
+
+    {"id":"a1","english":"clear","indonesian":"jelas","ipa":"/klɪr/","pos":"ADJECTIVE","definitionEn":"Easy to perceive, understand, or interpret.","exampleEn":"Her explanation was clear and concise.","exampleId":"Penjelasannya jelas dan ringkas.","synonyms":["lucid","plain"],"antonyms":["unclear","vague"]},
+    {"id":"a2","english":"bright","indonesian":"cerah","ipa":"/braɪt/","pos":"ADJECTIVE","definitionEn":"Giving out or reflecting much light; intelligent.","exampleEn":"A bright morning brings fresh energy.","exampleId":"Pagi yang cerah membawa energi baru.","synonyms":["radiant","vivid"],"antonyms":["dark","dim"]},
+    {"id":"a3","english":"quiet","indonesian":"tenang","ipa":"/ˈkwaɪət/","pos":"ADJECTIVE","definitionEn":"Making little or no noise.","exampleEn":"Find a quiet room for focused study.","exampleId":"Temukan ruangan yang tenang untuk belajar fokus.","synonyms":["calm","peaceful"],"antonyms":["loud","noisy"]},
+    {"id":"a4","english":"strong","indonesian":"kuat","ipa":"/strɔːŋ/","pos":"ADJECTIVE","definitionEn":"Having the power to move heavy weights or withstand great force.","exampleEn":"Strong habits lead to lasting success.","exampleId":"Kebiasaan yang kuat menghasilkan kesuksesan yang langgeng.","synonyms":["sturdy","resilient"],"antonyms":["weak","fragile"]},
+    {"id":"a5","english":"simple","indonesian":"sederhana","ipa":"/ˈsɪmpəl/","pos":"ADJECTIVE","definitionEn":"Easily understood or done; presenting no difficulty.","exampleEn":"Start with simple sentences before complex clauses.","exampleId":"Mulailah dengan kalimat sederhana sebelum klausa kompleks.","synonyms":["easy","basic"],"antonyms":["complex","difficult"]},
+    {"id":"a6","english":"ready","indonesian":"siap","ipa":"/ˈrɛdi/","pos":"ADJECTIVE","definitionEn":"In a suitable state for an action or situation; fully prepared.","exampleEn":"Are you ready for today's review session?","exampleId":"Apakah Anda siap untuk sesi ulasan hari ini?","synonyms":["prepared","set"],"antonyms":["unprepared"]},
+    {"id":"a7","english":"fresh","indonesian":"segar","ipa":"/frɛʃ/","pos":"ADJECTIVE","definitionEn":"Recently made or obtained; not stale or tired.","exampleEn":"Review cards while your mind is fresh.","exampleId":"Ulangi kartu saat pikiran Anda masih segar.","synonyms":["new","crisp"],"antonyms":["stale","tired"]},
+    {"id":"a8","english":"helpful","indonesian":"bermanfaat","ipa":"/ˈhɛlpfəl/","pos":"ADJECTIVE","definitionEn":"Giving or ready to give help.","exampleEn":"Example sentences are very helpful for context.","exampleId":"Kalimat contoh sangat bermanfaat untuk memahami konteks.","synonyms":["useful","supportive"],"antonyms":["unhelpful","useless"]},
+    {"id":"a9","english":"patient","indonesian":"sabar","ipa":"/ˈpeɪʃənt/","pos":"ADJECTIVE","definitionEn":"Able to accept or tolerate delays or problems without frustration.","exampleEn":"Be patient with yourself while learning a language.","exampleId":"Bersabarlah dengan diri sendiri saat belajar bahasa.","synonyms":["calm","tolerant"],"antonyms":["impatient"]},
+    {"id":"a10","english":"steady","indonesian":"stabil","ipa":"/ˈstɛdi/","pos":"ADJECTIVE","definitionEn":"Firmly fixed, supported, or balanced; regular and continuous.","exampleEn":"Steady daily effort beats occasional cramming.","exampleId":"Usaha harian yang stabil mengalahkan belajar kebut sesekali.","synonyms":["consistent","stable"],"antonyms":["unsteady","erratic"]},
+
+    {"id":"adv1","english":"slowly","indonesian":"perlahan","ipa":"/ˈsloʊli/","pos":"ADVERB","definitionEn":"At a slow speed; not quickly.","exampleEn":"Pronounce unfamiliar words slowly at first.","exampleId":"Ucapkan kata yang asing secara perlahan pada awalnya.","synonyms":["gradually","gently"],"antonyms":["quickly","rapidly"]},
+    {"id":"adv2","english":"clearly","indonesian":"dengan jelas","ipa":"/ˈklɪrli/","pos":"ADVERB","definitionEn":"In a clear manner; with clarity.","exampleEn":"Speak clearly so everyone can follow.","exampleId":"Bicaralah dengan jelas agar semua orang dapat mengikuti.","synonyms":["distinctly","plainly"],"antonyms":["vaguely"]},
+    {"id":"adv3","english":"daily","indonesian":"setiap hari","ipa":"/ˈdeɪli/","pos":"ADVERB","definitionEn":"Done, produced, or occurring every day.","exampleEn":"Practicing daily keeps your streak alive.","exampleId":"Berlatih setiap hari menjaga rentetan belajar Anda tetap hidup.","synonyms":["everyday"],"antonyms":["rarely"]},
+    {"id":"adv4","english":"carefully","indonesian":"dengan cermat","ipa":"/ˈkɛrfəli/","pos":"ADVERB","definitionEn":"In a way that deliberately avoids harm or errors.","exampleEn":"Read each question carefully without rushing.","exampleId":"Bacalah setiap pertanyaan dengan cermat tanpa terburu-buru.","synonyms":["attentively","thoroughly"],"antonyms":["carelessly"]},
+    {"id":"adv5","english":"always","indonesian":"selalu","ipa":"/ˈɔːlweɪz/","pos":"ADVERB","definitionEn":"At all times; on all occasions.","exampleEn":"Always check the IPA transcription when unsure.","exampleId":"Selalu periksa transkripsi IPA saat ragu.","synonyms":["constantly","forever"],"antonyms":["never"]},
+    {"id":"adv6","english":"soon","indonesian":"segera","ipa":"/suːn/","pos":"ADVERB","definitionEn":"In or after a short time.","exampleEn":"You will soon recognize these words in stories.","exampleId":"Anda akan segera mengenali kata-kata ini di dalam cerita.","synonyms":["shortly","presently"],"antonyms":["later","never"]},
+    {"id":"adv7","english":"together","indonesian":"bersama","ipa":"/təˈɡɛðər/","pos":"ADVERB","definitionEn":"With or in proximity to another person or people.","exampleEn":"Nouns and verbs work together to form thoughts.","exampleId":"Kata benda dan kata kerja bekerja bersama membentuk gagasan.","synonyms":["jointly","mutually"],"antonyms":["apart","separately"]},
+    {"id":"adv8","english":"quietly","indonesian":"dengan tenang","ipa":"/ˈkwaɪətli/","pos":"ADVERB","definitionEn":"In a quiet manner; with little or no noise.","exampleEn":"He studied quietly in the corner of the cafe.","exampleId":"Dia belajar dengan tenang di sudut kafe.","synonyms":["silently","calmly"],"antonyms":["loudly"]},
+    {"id":"adv9","english":"easily","indonesian":"dengan mudah","ipa":"/ˈiːzəli/","pos":"ADVERB","definitionEn":"Without difficulty or effort.","exampleEn":"After ten reviews, you will recall the meaning easily.","exampleId":"Setelah sepuluh kali ulasan, Anda akan mengingat artinya dengan mudah.","synonyms":["effortlessly","smoothly"],"antonyms":["hardly","with difficulty"]},
+    {"id":"adv10","english":"truly","indonesian":"sungguh-sungguh","ipa":"/ˈtruːli/","pos":"ADVERB","definitionEn":"In a truthful way; genuinely.","exampleEn":"Consistent learners truly master the language.","exampleId":"Pembelajar yang konsisten sungguh-sungguh menguasai bahasa.","synonyms":["genuinely","sincerely"],"antonyms":["falsely"]}
+  ],
+  "stories": [
+    {
+      "id": "story_day1_morning",
+      "title": "A Quiet Morning by the River",
+      "level": "BEGINNER",
+      "wordCount": 142,
+      "estimatedMinutes": 2,
+      "packId": "core_day1",
+      "content": "Every morning, Dina walks slowly along the quiet road near her house. She carries a small blue book and a bottle of fresh water. Near the wooden bench, she meets her friend Raka.\n\n\"Good morning, Raka! Are you ready to practice today?\" Dina asks clearly.\n\n\"Yes, I am always ready,\" Raka smiles. \"Yesterday I learned ten new words, and I remember them easily now.\"\n\nThey sit together under a bright tree. Dina opens her book and reads a simple story aloud. Raka listens carefully and repeats each sentence with a steady voice. When he forgets a word, Dina is patient and helpful. She writes a short note so he can understand the idea.\n\nBefore noon, they share their favorite sentences and walk home happily. Consistent daily practice builds a strong foundation, and soon English feels natural.",
+      "indonesianSummary": "Setiap pagi, Dina berjalan perlahan di jalan yang tenang bersama temannya Raka untuk membaca cerita sederhana dan berlatih pelafalan secara konsisten."
+    },
+    {
+      "id": "story_day1_library",
+      "title": "The Library Notebook",
+      "level": "INTERMEDIATE",
+      "wordCount": 156,
+      "estimatedMinutes": 3,
+      "packId": "core_day1",
+      "content": "In the center of town stood a quiet library with tall windows that welcomed the bright morning light. Arman visited the library daily because he wanted to build a strong command of English before 2027.\n\nHis teacher had given him one simple rule: learn words in living sentences, never in isolation. Whenever Arman discovered a new verb or adjective, he would write it clearly in his notebook alongside an Indonesian translation and read it quietly until the rhythm felt natural.\n\nOne afternoon, a younger student noticed Arman's organized pages and asked for advice. Arman was happy to share his spaced repetition schedule. \"Start slowly and stay steady,\" he explained. \"If you listen carefully and review regularly, you will truly understand what you read.\"\n\nTogether, they turned an ordinary afternoon into a shared milestone on the road toward fluency.",
+      "indonesianSummary": "Di perpustakaan kota, Arman mencatat kosakata baru dalam kalimat nyata dan membagikan metode pengulangan berjarak kepada pelajar lain."
+    }
+  ],
+  "grammarLessons": [
+    {
+      "id": "gram_svo",
+      "title": "1. Basic Sentence Structure (S + V + O)",
+      "level": "BEGINNER",
+      "summary": "English declarative sentences follow Subject + Verb + Object order.",
+      "explanation": "In English, the subject performs the action (Verb), and the object receives it. Adding an adverb at the end describes how, where, or when.\n\nPattern: Subject + Verb + Object + (Adverb)\nExample: She (S) reads (V) a book (O) carefully (Adv).",
+      "examples": [
+        "I learn English daily.",
+        "My friend writes clear notes.",
+        "They understand the story easily."
+      ],
+      "exercisePrompt": "Arrange the correct S + V + O order: 'reads / Dina / book / a'",
+      "exerciseOptions": [
+        "Dina reads a book",
+        "Reads Dina a book",
+        "A book Dina reads",
+        "Dina a book reads"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "gram_present_simple",
+      "title": "2. Present Simple for Daily Habits",
+      "level": "BEGINNER",
+      "summary": "Use the Present Simple tense for routines, habits, and general facts.",
+      "explanation": "For I, you, we, they: use the base verb (learn, walk, speak).\nFor he, she, it: add -s or -es (learns, walks, speaks).\n\nTip: Daily routines pair naturally with adverbs like 'always' and 'daily'.",
+      "examples": [
+        "He walks to school every morning.",
+        "We speak slowly during practice.",
+        "She remembers new words quickly."
+      ],
+      "exercisePrompt": "Choose the correct verb form: 'Raka ___ ten nouns every morning.'",
+      "exerciseOptions": [
+        "learn",
+        "learns",
+        "learning",
+        "learned"
+      ],
+      "correctOptionIndex": 1
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom_1",
+      "phrase": "Piece of cake",
+      "meaningId": "Sesuatu yang sangat mudah dilakukan",
+      "meaningEn": "Something very easy to do.",
+      "exampleEn": "After a week of practice, the matching quiz felt like a piece of cake."
+    },
+    {
+      "id": "idiom_2",
+      "phrase": "Break the ice",
+      "meaningId": "Mencairkan suasana agar lebih akrab",
+      "meaningEn": "To initiate conversation and ease tension in a social setting.",
+      "exampleEn": "Asking a simple question about hobbies is a great way to break the ice."
+    },
+    {
+      "id": "idiom_3",
+      "phrase": "Practice makes perfect",
+      "meaningId": "Latihan yang rutin membawa hasil sempurna",
+      "meaningEn": "Regular exercise of an activity or skill is the way to become proficient in it.",
+      "exampleEn": "Don't worry about small mistakes; practice makes perfect."
+    }
+  ]
+}
