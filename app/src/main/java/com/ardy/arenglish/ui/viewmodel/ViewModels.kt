@@ -74,46 +74,62 @@ class LearnViewModel @Inject constructor(
     private val dailyGoalFlow = settingsRepository.observeSettings()
         .flatMapLatest { learningRepository.observeDailyGoal(it.includeAdverbsInDailyGoal) }
 
-    val uiState: StateFlow<LearnUiState> = combine(
+    private val contentFlow = combine(
         dailyGoalFlow,
         learningRepository.observeAllWords(),
         learningRepository.observeGrammarLessons(),
-        learningRepository.observeIdioms(),
+        learningRepository.observeIdioms()
+    ) { goal, allWords, grammar, idioms ->
+        QuadContent(goal, allWords, grammar, idioms)
+    }
+
+    private val cardStateFlow = combine(
         _subMode,
         _currentCardIndex,
-        _reviewedTodayCount,
+        _reviewedTodayCount
+    ) { mode, cardIdx, reviewed ->
+        Triple(mode, cardIdx, reviewed)
+    }
+
+    private val quizStateFlow = combine(
         _quizQuestions,
         _quizScore,
         _quizAnswered
-    ) { values ->
-        val goal = values[0] as DailyGoalBreakdown
-        val allWords = values[1] as List<Word>
-        val grammar = values[2] as List<GrammarLesson>
-        val idioms = values[3] as List<Idiom>
-        val mode = values[4] as LearnSubMode
-        val cardIdx = values[5] as Int
-        val reviewed = values[6] as Int
-        val existingQuiz = values[7] as List<QuizQuestion>
-        val qScore = values[8] as Int
-        val qAnswered = values[9] as Int
+    ) { existingQuiz, qScore, qAnswered ->
+        Triple(existingQuiz, qScore, qAnswered)
+    }
 
+    val uiState: StateFlow<LearnUiState> = combine(
+        contentFlow,
+        cardStateFlow,
+        quizStateFlow
+    ) { content, cardUi, quizUi ->
+        val (mode, cardIdx, reviewed) = cardUi
+        val (existingQuiz, qScore, qAnswered) = quizUi
         val quiz = existingQuiz.ifEmpty {
-            quizEngine.buildSessionQuestions(goal.allSessionWords, allWords)
+            quizEngine.buildSessionQuestions(content.goal.allSessionWords, content.allWords)
         }
 
         LearnUiState(
-            dailyGoal = goal,
-            allWords = allWords,
-            grammarLessons = grammar,
-            idioms = idioms,
+            dailyGoal = content.goal,
+            allWords = content.allWords,
+            grammarLessons = content.grammar,
+            idioms = content.idioms,
             quizQuestions = quiz,
-            currentCardIndex = cardIdx.coerceIn(0, (goal.allSessionWords.size - 1).coerceAtLeast(0)),
+            currentCardIndex = cardIdx.coerceIn(0, (content.goal.allSessionWords.size - 1).coerceAtLeast(0)),
             reviewedTodayCount = reviewed,
             subMode = mode,
             quizScore = qScore,
             quizAnswered = qAnswered
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), LearnUiState())
+
+    private data class QuadContent(
+        val goal: DailyGoalBreakdown,
+        val allWords: List<Word>,
+        val grammar: List<GrammarLesson>,
+        val idioms: List<Idiom>
+    )
 
     fun setSubMode(mode: LearnSubMode) {
         _subMode.value = mode
